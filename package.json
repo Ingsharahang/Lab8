@@ -1,0 +1,24 @@
+{
+  "name": "helloworld",
+  "version": "1.0.0",
+  "description": "bootstrap and sass setup",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass sass:css --watch"
+  },
+  "keywords": [],
+  "author": "Ingsharhang",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ingsharahang/Lab5.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ingsharahang/Lab5/issues"
+  },
+  "homepage": "https://github.com/Ingsharahang/Lab5#readme",
+  "dependencies": {
+    "sass": "^1.93.2"
+  }
+}
