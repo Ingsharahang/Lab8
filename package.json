@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "sass": "sass sass:css --watch"
+    "sass": "sass sass:css --watch",
+    "sass-build": "sass sass:css",
+    "sass-watch": "sass --watch --no-source-map sass:css"
   },
   "keywords": [],
   "author": "Ingsharhang",
@@ -19,6 +21,7 @@
   },
   "homepage": "https://github.com/Ingsharahang/Lab5#readme",
   "dependencies": {
+    "bootstrap": "^5.3.8",
     "sass": "^1.93.2"
   }
 }

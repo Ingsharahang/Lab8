@@ -1,5 +1,7 @@
-body {
-  color: purple;
+.picture-size {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
 }
 
 /*# sourceMappingURL=style.css.map */
