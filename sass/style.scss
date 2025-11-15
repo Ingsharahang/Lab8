@@ -1,3 +1,6 @@
+// === Custom Project Styles (No Bootstrap Import) === //
+
+// Picture sizing for gallery images
 $picture-width: 150px;
 $picture-height: 150px;
 
@@ -5,4 +8,5 @@ $picture-height: 150px;
   width: $picture-width;
   height: $picture-height;
   object-fit: cover;
+  border-radius: 50%;
 }
